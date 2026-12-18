@@ -67,4 +67,4 @@ Reddit을 읽는 건 맞는 방법이다. 근데 20시간을 쓸 여유가 없�
 
 비슷한 고민 있으시면 편하게 연락주세요. → [contact@voidops.space](mailto:contact@voidops.space)
 
-*이 글은 직접 살펴본 제품에 대한 피드백 노트입니다. · [제품 노트 전체 보기](/categories/product-note/)*
+*이 글은 직접 살펴본 제품에 대한 피드백 노트입니다. · [제품 노트 전체 보기](/coding-bridge/categories/product-note/)*

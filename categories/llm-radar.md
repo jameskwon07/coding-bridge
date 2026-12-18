@@ -14,7 +14,7 @@ ChatGPT, Perplexity가 내 콘텐츠를 알고 있는지 측정합니다.
 <ul>
   {% for post in site.categories['LLM-Radar'] %}
   <li>
-    <a href="{{ post.url }}">{{ post.title }}</a>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     <small>{{ post.date | date: "%Y.%m.%d" }}</small>
     <p>{{ post.excerpt | strip_html | truncate: 120 }}</p>
   </li>
@@ -23,4 +23,4 @@ ChatGPT, Perplexity가 내 콘텐츠를 알고 있는지 측정합니다.
 
 ---
 
-[← 홈으로](/)
+[← 홈으로](/coding-bridge/)

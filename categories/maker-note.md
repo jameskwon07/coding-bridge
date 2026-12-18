@@ -13,7 +13,7 @@ permalink: /categories/maker-note/
 <ul>
   {% for post in site.categories['메이커노트'] %}
   <li>
-    <a href="{{ post.url }}">{{ post.title }}</a>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     <small>{{ post.date | date: "%Y.%m.%d" }}</small>
     <p>{{ post.excerpt | strip_html | truncate: 120 }}</p>
   </li>
@@ -22,4 +22,4 @@ permalink: /categories/maker-note/
 
 ---
 
-[← 홈으로](/)
+[← 홈으로](/coding-bridge/)
