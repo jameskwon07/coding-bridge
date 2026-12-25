@@ -60,4 +60,4 @@ AI 검색 최적화 도구를 직접 만드는 여정.
 
 ---
 
-*by James Kwon · [GitHub](https://github.com/jameskwon07)*
+*by James Kwon · [GitHub](https://github.com/jameskwon07) · 다른 블로그: [Testing Ideas with Simulation](https://jameskwon07.github.io/) (영문)*
