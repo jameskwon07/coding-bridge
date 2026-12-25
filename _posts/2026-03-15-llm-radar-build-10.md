@@ -168,9 +168,9 @@ Perplexity가 글을 읽긴 했지만 최종 답변에서 쓰지 않았다는 �
 
 ---
 
-← 이전 화: [9화 — Perplexity가 드디어 내 블로그를 인용했다](https://codingbridge.blog/2026/03/08/llm-radar-build-9/)
+← 이전 화: [9화 — Perplexity가 드디어 내 블로그를 인용했다](/coding-bridge/2026/03/08/llm-radar-build-9/)
 
-→ 다음 화: [11화 — 구조를 바꿨다. 2일 만에 재스캔했더니](https://codingbridge.blog/2026/03/17/llm-radar-build-11/)
+→ 다음 화: [11화 — 구조를 바꿨다. 2일 만에 재스캔했더니](/coding-bridge/2026/03/17/llm-radar-build-11/)
 
 ---
 

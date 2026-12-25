@@ -125,7 +125,7 @@ AI가 아직 내 브랜드를 모르는 상태입니다. 랜딩페이지에 서�
 
 ---
 
-← 이전 화: [LLM Radar 만들기 14화: 공개가 무서웠던 이유](https://codingbridge.blog/2026/03/26/llm-radar-build-14/)
+← 이전 화: [LLM Radar 만들기 14화: 공개가 무서웠던 이유](/coding-bridge/2026/03/26/llm-radar-build-14/)
 
 → 다음 화: 준비 중
 
