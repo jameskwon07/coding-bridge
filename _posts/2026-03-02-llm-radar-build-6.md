@@ -95,7 +95,7 @@ Perplexity가 웹 검색을 트리거하는 질문은 따로 있다.
 2. 검색 자체를 안 한 것
 
 이번엔 2번이었다. 다음 스캔에서는 질문 방식을 일부 바꿔볼 생각이다.
-← 이전 화: [5화: Gauge를 AI로 검색해봤다](https://codingbridge.blog/2026/03/01/llm-radar-build-5/)
+← 이전 화: [5화: Gauge를 AI로 검색해봤다](/coding-bridge/2026/02/28/llm-radar-build-5/)
 
 → 다음 화: [7화: 질문 하나 바꿨더니 Perplexity가 내 블로그를 인용했다](/coding-bridge/2026/03/06/llm-radar-build-7/)
 
